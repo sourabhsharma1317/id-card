@@ -1,5 +1,4 @@
 import React,{ useState } from 'react'
-import Login from './components/login'
 import Usercard from './Components/Usercard'
 import Register from './Components/register'
 
